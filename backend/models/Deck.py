@@ -8,8 +8,9 @@ from enums.Colors import Colors
 import random
 
 class Deck :
-    mazzo = []
+
     def __init__(self):
+        self.mazzo = []
         self.GenerateSpecialCard()
         self.GenerateNumberCard()
         self.GenerateEventCard()
@@ -40,6 +41,7 @@ class Deck :
     def draw(self):
         if self.len_deck() != 0:
             return self.mazzo.pop(len(self.mazzo)-1)
+        return None
 
     # Metodo che stampa la lista di carte del deck
     def string_deck(self):

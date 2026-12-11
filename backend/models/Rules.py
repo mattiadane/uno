@@ -55,7 +55,7 @@ class Rules:
     
     @staticmethod
     def select_random_color(table):
-        color = random.randint(0,4)
+        color = random.randint(0,3)
         print("Selected color is: " + str(Colors(color)))
         table.current_color = Colors(color)
 
