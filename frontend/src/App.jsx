@@ -37,7 +37,6 @@ export default function App() {
   useEffect(() => {
     if (!game || game.finish || game.is_human_turn || loading) return;
 
-    // Ritardo casuale tra 1500ms (1.5s) e 2800ms (2.8s)
     const delay = Math.floor(Math.random() * 5000) + 6000;
 
     const timer = setTimeout(() => {

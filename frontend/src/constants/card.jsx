@@ -40,11 +40,11 @@ export function getCardSubLabel(card) {
     case "CHANGE_LAP":
       return "GIRO";
     case "PLUS_TWO":
-      return "PESCA 2";
+      return "+2";
     case "PLUS_FOUR":
-      return "JOLLY +4";
+      return "+4";
     case "CHANGE_COLOUR":
-      return "COLORE";
+      return "COLOUR";
     default:
       return "";
   }

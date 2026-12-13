@@ -10,12 +10,7 @@ class Player:
     # Metodo che stampa il numero di carte nella mano del giocatore
     def get_hand_card_number(self):
         return len(self.hand)
-    # Metodo che stampa la mano del giocatore
-    def show_hand(self):
-        count = 0
-        for i in self.hand:
-            print(str(count) + " - " + str(i))
-            count += 1
+
     # Metodo che permette al giocatore di giocare una carta dopo averla scelta
     def play_card(self, index):
         return self.hand.pop(index)

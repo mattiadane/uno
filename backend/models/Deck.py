@@ -16,7 +16,7 @@ class Deck :
         self.GenerateEventCard()
 
     def GenerateSpecialCard(self):
-        for i in range(4):
+        for _ in range(4):
             self.mazzo.append(PlusFour())
             self.mazzo.append(ChangeColor())
 
@@ -27,8 +27,8 @@ class Deck :
                     self.mazzo.append(NumberCard(Colors(i),x))
                 self.mazzo.append(NumberCard(Colors(i),x))
     def GenerateEventCard(self):
-        for i in range(2):
-            for x in range(4):
+        for i in range(4):
+            for _ in range(2):
                 self.mazzo.append(PlusTwo(Colors(i)))
                 self.mazzo.append(ChangeLap(Colors(i)))
                 self.mazzo.append(StopCard(Colors(i)))
@@ -42,11 +42,7 @@ class Deck :
         if self.len_deck() != 0:
             return self.mazzo.pop(len(self.mazzo)-1)
         return None
-
-    # Metodo che stampa la lista di carte del deck
-    def string_deck(self):
-        for i in self.mazzo:
-            print(i)
+    
     # Metodo che controlla se il mazzo è vuoto
     def check_deck_is_empty(self):
         return len(self.mazzo) == 0
@@ -56,3 +52,4 @@ class Deck :
     # Metodo che restituisce il numero di carte nel mazzo
     def len_deck(self):
         return len(self.mazzo)
+
