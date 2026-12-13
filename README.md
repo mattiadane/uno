@@ -54,14 +54,13 @@ This simple heuristic makes the bot predictable but functional.
    ```
 2. Run the game:
    ```bash
-   python3 main.py
+   docker compose up
    ```
 
-The game starts directly in the terminal.
+The game starts in localhost
 
 ---
 
 ## 👤 Author
 
 Developed by **Mattia Danese**  
-One of my first programming projects created during high school.
